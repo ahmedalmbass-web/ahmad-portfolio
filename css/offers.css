@@ -1,0 +1,36 @@
+.offers-page { overflow: hidden; }
+.offers-header-inner { gap: 18px; }
+.offers-nav { display: flex; align-items: center; gap: clamp(12px, 2vw, 25px); }
+.offers-nav a { color: var(--muted); text-decoration: none; font-size: 12px; font-weight: 700; transition: color var(--transition); }
+.offers-nav a:hover { color: var(--accent-strong); }
+.offers-hero { padding: 100px 0 75px; background: radial-gradient(ellipse at 82% 22%, rgba(16,185,129,.12), transparent 42%), var(--bg); }
+.offers-hero h1 { max-width: 850px; margin: 0; font-size: clamp(34px, 5vw, 58px); line-height: 1.4; font-weight: 800; }
+.offers-lead { max-width: 720px; margin: 18px 0 27px; color: var(--muted); font-size: 15px; line-height: 2.1; }
+.offers-section { padding-top: 25px; padding-bottom: 85px; }
+.offers-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.offer-card { display: flex; flex-direction: column; padding: 28px; border: 1px solid var(--border); border-radius: 20px; background: var(--surface); min-width: 0; }
+.offer-featured { border-color: var(--border-strong); background: linear-gradient(145deg, rgba(16,185,129,.10), transparent 60%), var(--surface); }
+.offer-label { margin: 0 0 12px; color: var(--accent-strong); font: 800 10px "Manrope", sans-serif; letter-spacing: 1.8px; }
+.offer-card h2 { margin: 0; font-size: 22px; line-height: 1.6; }
+.offer-summary { min-height: 72px; margin: 12px 0 16px; color: var(--muted); font-size: 13px; line-height: 2; }
+.offer-price { display: flex; align-items: baseline; gap: 8px; margin: 0 0 18px; color: var(--muted); font-size: 12px; }
+.offer-price strong { color: var(--text); font: 800 30px "Manrope", sans-serif; }
+.offer-price-text { color: var(--accent-strong); font-size: 14px; font-weight: 800; min-height: 45px; }
+.offer-card ul { display: grid; gap: 10px; margin: 0 0 20px; padding: 0; list-style: none; }
+.offer-card li { position: relative; padding-inline-start: 23px; color: var(--text); font-size: 12px; line-height: 1.9; }
+.offer-card li::before { content: "✓"; position: absolute; inset-inline-start: 0; color: var(--accent-strong); font-weight: 800; }
+.offer-note { margin: auto 0 18px; padding: 12px 14px; border-inline-start: 2px solid var(--accent); background: rgba(16,185,129,.055); color: var(--muted); font-size: 11px; line-height: 1.9; }
+.offer-link { align-self: flex-start; color: var(--accent-strong); font-size: 12px; font-weight: 800; text-decoration: none; text-underline-offset: 5px; }
+.offer-link:hover { text-decoration: underline; }
+.offers-disclaimer { max-width: 850px; margin: 24px auto 0; color: var(--muted); font-size: 11px; line-height: 2; text-align: center; }
+.offers-bottom { padding: 65px 0; background: var(--bg-soft); border-block: 1px solid var(--border); }
+.offers-bottom-inner { display: flex; align-items: center; justify-content: space-between; gap: 30px; }
+.offers-bottom h2 { max-width: 650px; margin: 0; font-size: clamp(24px, 3.5vw, 38px); line-height: 1.6; }
+@media (max-width: 900px) { .offers-nav { display: none; } }
+@media (max-width: 680px) {
+  .offers-hero { padding: 75px 0 50px; }
+  .offers-grid { grid-template-columns: 1fr; }
+  .offer-card { padding: 23px; }
+  .offer-summary { min-height: 0; }
+  .offers-bottom-inner { align-items: flex-start; flex-direction: column; }
+}
